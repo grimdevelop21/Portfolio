@@ -1,59 +1,36 @@
 
-// =================================
-// AUSTIN GRIM PORTFOLIO
-// DARK / LIGHT MODE
-// =================================
+// =========================
+// DARK / LIGHT MODE TOGGLE
+// =========================
 
 const themeToggle = document.getElementById("theme-toggle");
 
-// Load previously saved theme
+// Load the saved theme when the page opens
 const savedTheme = localStorage.getItem("portfolio-theme");
 
-// Apply saved theme when website loads
 if (savedTheme === "dark") {
     document.body.classList.add("dark-mode");
+    themeToggle.textContent = "☀️";
+    themeToggle.setAttribute("aria-label", "Switch to light mode");
+} else {
+    document.body.classList.remove("dark-mode");
+    themeToggle.textContent = "🌙";
+    themeToggle.setAttribute("aria-label", "Switch to dark mode");
 }
 
-// Update toggle button
-function updateThemeButton() {
-
-    const isDark = document.body.classList.contains("dark-mode");
-
-    if (isDark) {
-        themeToggle.textContent = "☀️";
-
-        themeToggle.setAttribute(
-            "aria-label",
-            "Switch to light mode"
-        );
-
-    } else {
-        themeToggle.textContent = "🌙";
-
-        themeToggle.setAttribute(
-            "aria-label",
-            "Switch to dark mode"
-        );
-    }
-}
-
-// Set initial button appearance
-updateThemeButton();
-
-// Handle theme switching
+// Switch themes when the button is clicked
 themeToggle.addEventListener("click", function () {
-
     document.body.classList.toggle("dark-mode");
 
-    const isDark = document.body.classList.contains("dark-mode");
+    const isDarkMode = document.body.classList.contains("dark-mode");
 
-    // Save visitor's preference
-    localStorage.setItem(
-        "portfolio-theme",
-        isDark ? "dark" : "light"
-    );
-
-    // Update button icon
-    updateThemeButton();
-
+    if (isDarkMode) {
+        themeToggle.textContent = "☀️";
+        themeToggle.setAttribute("aria-label", "Switch to light mode");
+        localStorage.setItem("portfolio-theme", "dark");
+    } else {
+        themeToggle.textContent = "🌙";
+        themeToggle.setAttribute("aria-label", "Switch to dark mode");
+        localStorage.setItem("portfolio-theme", "light");
+    }
 });
