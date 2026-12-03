@@ -171,6 +171,7 @@ a {
     border-radius: 8px;
     font-weight: 700;
     transition: 0.2s;
+    text-align: center;
 }
 
 .btn-primary {
@@ -266,6 +267,7 @@ a {
     color: var(--primary);
     font-weight: 700;
     font-size: 0.9rem;
+    margin-top: 5px;
 }
 
 /* =========================
@@ -577,6 +579,15 @@ body.dark-mode .theme-toggle {
 
     .education-card {
         flex-direction: column;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
     }
 
     .contact-links {
