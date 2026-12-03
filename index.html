@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Austin Grim's personal portfolio - Cybersecurity Analytics and Operations student at Penn State.">
-    <title>Austin Grim | Cybersecurity Student</title>
+    <meta name="description" content="Austin Grim's portfolio - Cybersecurity Analytics and Operations student at Penn State.">
+
+    <title>Austin Grim | Cybersecurity Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,13 +25,23 @@
             <div class="nav-links">
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
-                <a href="https://github.com/grimdevelop21" target="_blank">GitHub ↗</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        type="button"
+                        aria-label="Switch to dark mode">
+                    🌙
+                </button>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
+
+        <!-- Hero Section -->
         <section class="hero" id="home">
 
             <div class="hero-glow glow-one"></div>
@@ -59,15 +70,25 @@
                 </p>
 
                 <div class="hero-actions">
+
                     <a class="button button-primary" href="#about">
                         Get to know me ↓
                     </a>
 
                     <a class="button button-secondary"
                        href="https://github.com/grimdevelop21"
-                       target="_blank">
-                        View my GitHub ↗
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
                     </a>
+
+                    <a class="button button-secondary"
+                       href="https://www.linkedin.com/in/austin-grim-a20b613b4/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
                 </div>
 
             </div>
@@ -78,6 +99,7 @@
             </div>
 
         </section>
+
 
         <!-- About Me Section -->
         <section class="section container" id="about">
@@ -135,6 +157,7 @@
 
         </section>
 
+
         <!-- Education Section -->
         <section class="education-section" id="education">
 
@@ -147,9 +170,7 @@
 
                 <article class="education-card">
 
-                    <div class="education-icon">
-                        PSU
-                    </div>
+                    <div class="education-icon">PSU</div>
 
                     <div class="education-details">
 
@@ -180,7 +201,185 @@
             </div>
         </section>
 
-        <!-- Coming Soon Section -->
+
+        <!-- Technical Skills Section -->
+        <section class="skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">03 / TECHNICAL SKILLS</p>
+                    <h2>Tools I've worked with<span>.</span></h2>
+
+                    <p class="section-description">
+                        Technologies and tools I've gained experience with
+                        through coursework, labs, and projects.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">PT</div>
+                        <h3>Cisco Packet Tracer</h3>
+                        <p>Network configuration and simulation</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">WI</div>
+                        <h3>Wireshark</h3>
+                        <p>Network traffic analysis and packet inspection</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">LIN</div>
+                        <h3>Linux</h3>
+                        <p>Command-line tools and Linux environments</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">SQL</div>
+                        <h3>SQL</h3>
+                        <p>Database queries and database management</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">04 / PROJECTS</p>
+                    <h2>Things I've worked on<span>.</span></h2>
+
+                    <p class="section-description">
+                        A collection of projects I've worked on through
+                        coursework and personal learning.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-top">
+                            <div class="project-icon">01</div>
+                            <span class="project-type">WEB DEVELOPMENT</span>
+                        </div>
+
+                        <h3>ClubU Online Storefront</h3>
+
+                        <p class="project-description">
+                            A group-developed online storefront project
+                            created for IST 256 at Penn State. The website
+                            allows users to explore events, view available
+                            options, and make reservations through an
+                            interactive shopping experience.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>SQL</span>
+                        </div>
+
+                        <a class="project-link"
+                           href="https://github.com/KrishP-Coder/Final-Project-IST-256_Group-9"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            View Project on GitHub
+                            <span>↗</span>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">05 / CONTACT</p>
+                    <h2>Let's connect<span>.</span></h2>
+                </div>
+
+                <p class="contact-description">
+                    Interested in connecting or discussing opportunities?
+                    Feel free to reach out!
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="mailto:grimaustin02@gmail.com"
+                       class="contact-card">
+
+                        <span class="contact-icon">✉</span>
+
+                        <div>
+                            <h3>Email</h3>
+                            <p>grimaustin02@gmail.com</p>
+                        </div>
+
+                        <span class="contact-arrow">↗</span>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/austin-grim-a20b613b4/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-card">
+
+                        <span class="contact-icon">in</span>
+
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p>Connect with me professionally</p>
+                        </div>
+
+                        <span class="contact-arrow">↗</span>
+
+                    </a>
+
+                    <a href="https://github.com/grimdevelop21"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-card">
+
+                        <span class="contact-icon">GH</span>
+
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>Explore my projects and code</p>
+                        </div>
+
+                        <span class="contact-arrow">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Closing Section -->
         <section class="closing-section container">
 
             <p class="eyebrow">MORE COMING SOON</p>
@@ -192,15 +391,33 @@
                 Check back as I add more to my portfolio.
             </p>
 
-            <a class="text-link"
-               href="https://github.com/grimdevelop21"
-               target="_blank">
-                Explore my GitHub ↗
-            </a>
+            <div class="closing-links">
+
+                <a class="text-link"
+                   href="https://github.com/grimdevelop21"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a class="text-link"
+                   href="https://www.linkedin.com/in/austin-grim-a20b613b4/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a class="text-link"
+                   href="mailto:grimaustin02@gmail.com">
+                    Email Me ↗
+                </a>
+
+            </div>
 
         </section>
 
     </main>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -218,6 +435,8 @@
         </div>
 
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
